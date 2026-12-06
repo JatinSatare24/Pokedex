@@ -24,7 +24,7 @@ const typeColors = {
 
 export default function PokemonCard({ id, name, imageUrl, types }: Pokemon) {
     return (
-        <div className="bg-white round-lg shadow-lg overflow-hidden transform transition-transofrm hover:scale-105 p-4 text-center">
+        <div className="bg-white rounded-md shadow-lg overflow-hidden transform transition-transofrm hover:scale-105 p-4 text-center">
             <div className="relative aspect-square mb-4">
                 <Image src={imageUrl} alt={name} width={250} height={250} className="w-full h-full object-contain"/>
             </div>
